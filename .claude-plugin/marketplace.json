@@ -1,0 +1,5 @@
+{
+  "name": "claude-token-speed",
+  "owner": { "name": "pnarimani" },
+  "plugins": [{ "name": "token-speed", "source": "./" }]
+}

@@ -1,0 +1,1 @@
+{"name":"token-speed","version":"0.2.0","description":"Shows output tokens per second and prompt cache hit rate at the right of the prompt footer","types":"./types/index.d.ts"}
